@@ -11,3 +11,79 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.container{
+  border:2px solid blue;
+  border-radius: 10px;
+  border: none;
+  background-color:orange;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items: center;
+  width:300px;
+  padding:150px 0;
+  margin-top:20px;
+}
+
+.container h1{
+  color:white;
+}
+.container form input{
+  border-radius:10px;
+  width:250px;
+  height:20px;
+}
+
+label{
+  color:white;
+}
+
+.whole{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+
+}
+.header{
+  display:flex;
+  margin-left:50px;
+  justify-content: space-between;
+}
+
+.img img{
+  margin-left:170px;
+
+}
+
+
+.navbar{
+  display:flex;
+  border:2px solid white;
+  background-color: orange;
+  border-radius: 10px;
+  width:1000px;
+  margin:20px 100px 0 20px;
+  padding:10px 10px 10px 200px;
+  height:30px;
+}
+
+.navbar a{
+  text-decoration: none;
+  margin:0 40px;
+  color:white;
+}
+
+.content h1{
+    color:orange;
+}
+
+
+.footer{
+  border:2px solid white;
+  background-color: orange;
+  padding:10px;
+  margin:30px 0 0 0;
+  color:white;
+}
